@@ -1,0 +1,5 @@
+{
+  "name": "Pane & Caffè Ordini",
+  "description": "Un'applicazione web per ordinare panini e bibite da Pane & Caffè e inviare l'ordine tramite WhatsApp.",
+  "requestFramePermissions": ["geolocation"]
+}
